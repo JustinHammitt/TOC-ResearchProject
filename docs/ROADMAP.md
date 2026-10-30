@@ -60,5 +60,6 @@ Dates below come from the supplied guidelines; all deadlines are 11:59 PM Easter
 | December 4 | Final 4–5 page ACM-format report and runnable repository |
 
 The progress report should distinguish the implemented NFA milestone from the
-remaining conversions and validation. No progress report or final report has
-been drafted as part of this initial implementation.
+remaining conversions and validation. `Progress report.md` contains factual
+preparation notes for drafting the midway report. The final report remains to
+be written.
