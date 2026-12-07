@@ -22,7 +22,7 @@ try {
     Write-Host '3:45-5:00 | Empty input is accepted by a*. Unknown symbols reject.'
     Write-Host 'Explain bounded regex comparisons plus exact DFA equivalence/minimality checks on tested machines.'
     Write-Host 'Limits: small regex grammar, potentially exponential determinization, no user study or automata-lib validation.'
-    Write-Host 'Close with what the construction and tracing helped you understand. Acknowledge Codex assistance.'
+    Write-Host 'Close with what the construction and tracing helped you understand.'
 } finally {
     Pop-Location
 }

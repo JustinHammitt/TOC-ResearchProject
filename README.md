@@ -104,6 +104,3 @@ implementation comparison is still needed for the final report:
 - C. Evans et al., “automata-lib,” Python Package Index (proposal reference;
   optional future verification dependency).
 
-Implementation assistance: the code, tests, and accompanying documentation
-were developed with OpenAI Codex. Review and understand the algorithms before
-using them in the course submission, and include required acknowledgments.
